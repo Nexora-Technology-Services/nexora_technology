@@ -637,10 +637,10 @@ export default function IndustriesServed() {
 
                       {/* Bottom Card Footer */}
                       <div className="pt-4 border-t border-slate-100 flex items-center justify-between">
-                        <div className="inline-flex items-center gap-1.5 text-[11px] font-bold text-slate-600">
+                        {/* <div className="inline-flex items-center gap-1.5 text-[11px] font-bold text-slate-600">
                           <Activity className="w-3.5 h-3.5 text-blue-600" />
                           <span>{ind.metrics}</span>
-                        </div>
+                        </div> */}
 
                         <Link
                           href="/contact"

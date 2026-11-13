@@ -810,7 +810,7 @@ export default function CustomDevelopments() {
                   </p>
                 </div>
 
-                <div className="pt-4 border-t border-slate-200/70 mt-auto">
+                {/* <div className="pt-4 border-t border-slate-200/70 mt-auto">
                   <p className="text-[10px] font-bold text-slate-500 uppercase tracking-wider mb-2">
                     Key Outputs:
                   </p>
@@ -825,7 +825,7 @@ export default function CustomDevelopments() {
                       </li>
                     ))}
                   </ul>
-                </div>
+                </div> */}
               </div>
             ))}
           </div>
