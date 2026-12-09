@@ -100,10 +100,9 @@ export default function Contact() {
       icon: MapPin,
       label: "Global Headquarters",
       value:
-        "# 44/1, 2nd Floor, 16th Cross, Jayanagar, 7th Block (west), K.R. Road",
+        "No 3284, 4th Floor, V K Towers, K R Road, Banashankari 2nd Stage",
       subvalue: "Bengaluru, Karnataka - 560070, India",
-      action:
-        "https://www.google.com/maps/place/12%C2%B055'20.0%22N+77%C2%B034'25.8%22E",
+      action: "https://maps.app.goo.gl/rcqACqEfoHZZE3du7",
       actionLabel: "View on Google Maps",
     },
     {
@@ -641,7 +640,7 @@ export default function Contact() {
             </div>
 
             <a
-              href="https://www.google.com/maps/dir/?api=1&destination=12.9222185,77.573822"
+              href="https://maps.app.goo.gl/rcqACqEfoHZZE3du7"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-[#0051fe] hover:bg-[#0051fe] hover:text-white border border-blue-200 font-extrabold text-xs uppercase tracking-wider shadow-sm transition-all duration-300 hover:shadow-md group"
@@ -670,7 +669,7 @@ export default function Contact() {
             {/* High-Performance Embed */}
             <div className="relative rounded-2xl overflow-hidden w-full h-[400px]">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d971.5!2d77.573822!3d12.9222185!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2s!5e0!3m2!1sen!2sin!4v1699000000000!5m2!1sen!2sin"
+                src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d243.044949823385!2d77.57337325114442!3d12.925760777528652!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1796818780038!5m2!1sen!2sin"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
@@ -692,7 +691,7 @@ export default function Contact() {
                 </span>
               </div>
               <a
-                href="https://www.google.com/maps/place/12%C2%B055'20.0%22N+77%C2%B034'25.8%22E"
+                href="https://maps.app.goo.gl/UqygYafHZASNgViN8"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-[#0051fe] font-extrabold hover:underline inline-flex items-center gap-1"
