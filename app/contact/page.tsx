@@ -640,7 +640,9 @@ export default function Contact() {
             </div>
 
             <a
-              href="https://maps.app.goo.gl/rcqACqEfoHZZE3du7"
+              href={`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(
+                "No 3284, Ground & 1st Floor, 2nd Stage, near Uphaar Sagar, K.R.Road, Banashankari 2nd Stage, Banashankari, Bengaluru, Karnataka 560070"
+              )}`}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-[#0051fe] hover:bg-[#0051fe] hover:text-white border border-blue-200 font-extrabold text-xs uppercase tracking-wider shadow-sm transition-all duration-300 hover:shadow-md group"
